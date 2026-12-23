@@ -5,7 +5,15 @@
     "scheme": "firstapp",
     "plugins": [
       "expo-router",
-      "expo-image"
+      "expo-image",
+      [
+      "expo-splash-screen",
+      {
+        "backgroundColor": "#25292e",
+        "image": "./assets/images/splash-icon.png",
+        "imageWidth": 76
+      }
+    ]
     ],
     "version": "1.0.0",
     "orientation": "portrait",
@@ -17,7 +25,8 @@
     },
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "icon": "./assets/expo.icon"
     },
     "android": {
       "adaptiveIcon": {

@@ -1,15 +1,13 @@
 import { StyleSheet } from 'react-native';
-import { Image, type ImageSource } from 'expo-image';
+import { Image, ImageSource } from 'expo-image';
 
 type Props = {
-  imgSource: ImageSource;
+  imgSource: ImageSource | number;
   selectedImage?: string;
 };
 
 export default function ImageViewer({ imgSource, selectedImage }: Props) {
-  const imageSource = selectedImage ? { uri: selectedImage } : imgSource;
-
-  return <Image source={imageSource} style={styles.image} />;
+  return <Image source={selectedImage || imgSource} style={styles.image} />;
 }
 
 const styles = StyleSheet.create({
